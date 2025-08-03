@@ -1,0 +1,214 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #f9f9f9, #e4f1ff, #d0f0c0, #fff);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  color: #333;
+  overflow-x: hidden;
+  padding-bottom: 5rem;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 4rem 1rem 3rem;
+  background: linear-gradient(120deg, #2b5876, #4e4376);
+  color: white;
+  position: relative;
+  animation: fadeSlideDown 1.5s ease-in-out;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  animation: typing 3.5s steps(30, end);
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+}
+
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: white; }
+}
+
+nav {
+  margin-top: 1.5rem;
+}
+
+nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  padding-bottom: 5px;
+  position: relative;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* PROFILE IMAGE */
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: block;
+  margin: 2rem auto;
+  object-fit: cover;
+  border: 5px solid #ffffff;
+  box-shadow: 0 0 25px rgba(255,255,255,0.4), 0 0 40px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+  transform-style: preserve-3d;
+}
+
+.profile-pic:hover {
+  transform: rotateY(15deg) scale(1.05);
+}
+
+/* SECTION */
+section {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  animation: slideInFade 1.5s ease-in-out;
+}
+
+/* HEADINGS */
+h3 {
+  color: #2c3e50;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  border-left: 6px solid #4e4376;
+  padding-left: 0.8rem;
+  font-size: 1.6rem;
+}
+
+/* LISTS */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  background: linear-gradient(135deg, #e8f5e9, #d0f0c0);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  transform: scale(1);
+}
+
+ul li:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #cde8d0, #b8f0a7);
+}
+
+/* PARAGRAPH */
+p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ANIMATIONS */
+@keyframes gradientShift {
+  0% { background-position: 0% 50% }
+  50% { background-position: 100% 50% }
+  100% { background-position: 0% 50% }
+}
+
+@keyframes fadeSlideDown {
+  0% { opacity: 0; transform: translateY(-50px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInFade {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.project {
+  background: #fff;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.project a {
+  color: #1f4037;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.project a:hover {
+  color: #4e4376;
+}
+.contact-list {
+  list-style-type: none;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.contact-list li {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #f0f9ff;
+  border-left: 5px solid #3498db;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: background 0.3s ease;
+}
+
+.contact-list li:hover {
+  background: #e1f1ff;
+}
+
+.contact-list a {
+  color: #2c3e50;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-list a:hover {
+  color: #4e4376;
+}
+
